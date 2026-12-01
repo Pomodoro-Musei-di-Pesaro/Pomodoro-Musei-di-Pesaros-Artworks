@@ -12,12 +12,6 @@
     "uniques": 2
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/blob/main/SECURITY.md",
-    "title": "/blob/main/SECURITY.md",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/blob/main/SUPPORT.md",
     "title": "/blob/main/SUPPORT.md",
     "count": 2,
@@ -36,14 +30,14 @@
     "uniques": 1
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/commits/main/CONTRIBUTING.md",
-    "title": "/commits/main/CONTRIBUTING.md",
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/blob/main/SECURITY.md",
+    "title": "/blob/main/SECURITY.md",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/commits/main/SECURITY.md",
-    "title": "/commits/main/SECURITY.md",
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/commits/main/CONTRIBUTING.md",
+    "title": "/commits/main/CONTRIBUTING.md",
     "count": 1,
     "uniques": 1
   },
@@ -56,6 +50,12 @@
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/graphs/contributors",
     "title": "/graphs/contributors",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/tags",
+    "title": "/tags",
     "count": 1,
     "uniques": 1
   }
