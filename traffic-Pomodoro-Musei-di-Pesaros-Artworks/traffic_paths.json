@@ -2,12 +2,18 @@
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/tree/main/Musei_Oliveriani_Stamp",
     "title": "/tree/main/Musei_Oliveriani_Stamp",
-    "count": 4,
-    "uniques": 4
+    "count": 3,
+    "uniques": 3
   },
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks",
     "title": "Overview",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/branches",
+    "title": "/branches",
     "count": 2,
     "uniques": 2
   },
@@ -18,8 +24,8 @@
     "uniques": 1
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/branches",
-    "title": "/branches",
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/issues",
+    "title": "/issues",
     "count": 1,
     "uniques": 1
   },
