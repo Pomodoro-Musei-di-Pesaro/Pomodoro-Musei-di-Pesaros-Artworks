@@ -6,14 +6,8 @@
     "uniques": 3
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks",
-    "title": "Overview",
-    "count": 2,
-    "uniques": 2
-  },
-  {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/tree/main/Musei_Oliveriani_Stamp",
-    "title": "/tree/main/Musei_Oliveriani_Stamp",
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
     "count": 2,
     "uniques": 2
   },
@@ -24,14 +18,14 @@
     "uniques": 2
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/blob/main/CODE_OF_CONDUCT.md",
-    "title": "/blob/main/CODE_OF_CONDUCT.md",
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks",
+    "title": "Overview",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/blob/main/LICENSE",
-    "title": "/blob/main/LICENSE",
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/blob/main/CODE_OF_CONDUCT.md",
+    "title": "/blob/main/CODE_OF_CONDUCT.md",
     "count": 1,
     "uniques": 1
   },
@@ -50,6 +44,12 @@
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/issues",
     "title": "/issues",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaros-Artworks/tree/main/Musei_Oliveriani_Stamp",
+    "title": "/tree/main/Musei_Oliveriani_Stamp",
     "count": 1,
     "uniques": 1
   }
